@@ -14,3 +14,4 @@
   * Mr. Antônio Duarte Pereira Junior, Full Professor, Fluminense Federal University (Brésil)
 * **Examiner:** Mr. Mahouton Jonas Stephane HOUNDJO, Professeur titulaire, Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques (Bénin)
 * **Director of thesis:** Mr. Dine OUSMANE SAMARY, Maître de conférence (Dr/MCF), Université d'Abomey-Calavi (Bénin)
+[Télécharger la thèse complète (PDF)](./Seke_Fawaaz_Zime_Yerima_PhD_21_10_2025....pdf)
